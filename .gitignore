@@ -1,0 +1,13 @@
+# Ejecutables generados al compilar
+detective
+detective.exe
+*.exe
+*.out
+
+# Archivos objeto / intermedios
+*.o
+*.obj
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
